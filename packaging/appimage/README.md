@@ -12,4 +12,12 @@ The AppImage packages the native recorder and desktop metadata. It loads GStream
 
 On a machine without FUSE, run `APPIMAGE_EXTRACT_AND_RUN=1 ./ObsLite-x86_64.AppImage`. The binary built on Debian 13 targets that distribution's system libraries.
 
+## Black preview after selecting a screen
+
+On Debian 13, the desktop can show the screen picker even when GStreamer is missing its PipeWire capture plugin. If the preview stays black and Obs Lite asks you to add a source again, install the plugin and reopen the AppImage.
+
+```sh
+sudo apt install gstreamer1.0-pipewire
+```
+
 This AppImage is an unofficial ZonaEducacional build of [Obs Lite](https://github.com/25Dark25/ObsLite). The package includes the upstream MIT license and third-party notices under `usr/share/doc/obs-lite/`.
