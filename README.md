@@ -1,5 +1,7 @@
 # Obs Lite
 
+> Este fork da ZonaEducacional publica um AppImage não oficial para Debian 13 x86_64. Acesse os [downloads do AppImage](https://github.com/zonaeducacional/ObsLite/releases) e as [instruções de empacotamento](packaging/appimage/README.md). O projeto original e suas distribuições oficiais estão em [25Dark25/ObsLite](https://github.com/25Dark25/ObsLite).
+
 Lightweight screen recorder for Windows and Linux, a small alternative to OBS Studio for recording:
 on Windows a single ~8 MB `.exe`, on Linux a ~4 MB Flatpak, with no bundled browser. The interface
 follows OBS Studio, so OBS users find everything where they expect it.
